@@ -1,0 +1,34 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "owner": "freeCodeCamp",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "description": "A community-driven platform to learn coding through hands-on projects.",
+    "language": "TypeScript",
+    "starred_at": "2026-11-18"
+  },
+  {
+    "name": "Python",
+    "owner": "TheAlgorithms",
+    "url": "https://github.com/TheAlgorithms/Python",
+    "description": "All algorithms implemented in Python for education.",
+    "language": "Python",
+    "starred_at": "2026-10-02"
+  },
+  {
+    "name": "D3",
+    "owner": "d3",
+    "url": "https://github.com/d3/d3",
+    "description": "A JavaScript library for visualizing data with web standards.",
+    "language": "JavaScript",
+    "starred_at": "2026-08-24"
+  },
+  {
+    "name": "Oh My Zsh",
+    "owner": "ohmyzsh",
+    "url": "https://github.com/ohmyzsh/ohmyzsh",
+    "description": "A community-driven framework for managing your zsh configuration.",
+    "language": "Shell",
+    "starred_at": "2026-06-11"
+  }
+]
